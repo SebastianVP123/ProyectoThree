@@ -203,7 +203,7 @@ input[type="checkbox"]:checked {
 }
 
 input[type="checkbox"]:checked::after {
-  content: '✓';
+  content: 'âœ“';
   position: absolute;
   top: 50%;
   left: 50%;
@@ -343,7 +343,7 @@ button:disabled:hover {
   box-shadow: 0 2px 12px #2563eb22;
 }
 
-/* Animación suave para todos los elementos interactivos */
+/* AnimaciÃ³n suave para todos los elementos interactivos */
 * {
   box-sizing: border-box;
 }
@@ -352,7 +352,7 @@ input, textarea, select, button {
   font-family: inherit;
 }
 
-/* Estilos para elementos específicos en ejercicios */
+/* Estilos para elementos especÃ­ficos en ejercicios */
 .ejercicio-resultado {
   background: linear-gradient(120deg, #f0f9ff 0%, #e0f2fe 100%);
   border: 2px solid #0ea5e9;
