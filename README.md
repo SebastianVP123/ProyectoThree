@@ -37,7 +37,7 @@ Three React es un proyecto diseñado como herramienta de aprendizaje que cubre l
 
 1. Clona el repositorio:
 ```bash
-git clone https://github.com/SebastianVP123/Proyecto_Three.git
+git clone https://github.com/SebastianVP123/ProyectoThree.git
 ```
 
 2. Instala las dependencias:
